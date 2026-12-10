@@ -60,5 +60,6 @@ to help HR teams understand who is leaving and why.
 
 ## Author
 Ananta Singh Baghel
+
 LinkedIn: www.linkedin.com/in/
 ananta-singh-baghel-575821452
