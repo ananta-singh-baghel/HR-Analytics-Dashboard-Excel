@@ -6,7 +6,7 @@ employee attrition, demographics and job satisfaction for **1,470 employees**
 to help HR teams understand who is leaving and why.
 
 ## Dashboard Preview
-![Dashboard Preview](images/dashboard-preview.png)
+![Dashboard Preview](HR%20Analytics%20Dashboard.png)
 
 ## Objectives
 - Track headcount, attrition and attrition rate
